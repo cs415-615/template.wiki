@@ -1,6 +1,6 @@
 #Setting up the Github Account for the Parallel Computing class
 
-**Reference this page for help with git commands [Simple Usage of GitHub](https://thebest404pageever.com/)**
+**Reference this page for help with git commands [Simple Usage of GitHub](https://github.com/cs415-615/template/wiki/Simple-Usage-of-GitHub)**
 
 ## 1) Setup a new Github under your account
 Make an account with your @nevada.unr.edu email in order to receive private repositories. When making the repository do not initialize with a README or .gitignore. **Be sure to make this repository Private.** Once created there is a box that has ```git remote add origin https://github.com/<UserName>/<RepoName>.git```. Be sure to copy and save that single line of code.
