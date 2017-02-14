@@ -9,6 +9,7 @@ Make an account with your @nevada.unr.edu email in order to receive private repo
 In this step, use the terminal and change to a directory where you would like the assignments stored. Then clone the repository and change the remote to point to the newly create repository in step 1. By the end of the new computer-graphics repository should be on your newly created repository.
 ```bash
 git clone https://github.com/cs415-615/template.git
+cd template
 rm -rf .git/
 git init
 git add .
