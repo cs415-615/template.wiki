@@ -6,7 +6,7 @@
 Make an account with your @nevada.unr.edu email in order to receive private repositories. When making the repository do not initialize with a README or .gitignore. **Be sure to make this repository Private.** Once created there is a box that has ```git remote add origin https://github.com/<UserName>/<RepoName>.git```. Be sure to copy and save that single line of code.
 
 ## 2) Clone the cs415-615 repository and change remote
-In this step, use the terminal and change to a directory where you would like the assignments stored. Then clone the repository and change the remote to point to the newly create repository in step 1. By the end of the new computer-graphics repository should be on your newly created repository.
+In this step, use the terminal and change to a directory where you would like the assignments stored. Then clone the repository and change the remote to point to the newly create repository in step 1. By the end of the new parallel  repository should be on your newly created repository.
 ```bash
 git clone https://github.com/cs415-615/template.git
 cd template
@@ -19,4 +19,4 @@ git push -u origin master
 ```
 
 ## 3) Add the Graders to the Repository
-Go to the main page of your new graphics repository and select Settings. On this page select the Collaborators tabs and add the Graders to this repository. The name of the graders Github account: cs415-615 (Photo of this account should be the Stanford Dragon).
+Go to the main page of your new graphics repository and select Settings. On this page select the Collaborators tabs and add the Graders to this repository. The name of the graders Github account: cs415-615 
